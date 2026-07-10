@@ -1,0 +1,8 @@
+{
+  "name": "fable-mode",
+  "description": "Gives any Claude model Fable 5's measured judgement behaviors: calibrated persistence, hypothesis discipline, pre-ship verification, documented-intent fixes, bias to action. Benchmark-validated.",
+  "version": "4.2.0",
+  "author": {
+    "name": "Fergana Labs"
+  }
+}

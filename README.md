@@ -36,7 +36,7 @@ prompt closes a real perception or ceiling gap.
 
 ## What's in the skill
 
-Thirteen imperative rules ([SKILL.md](SKILL.md)), each written against a
+Thirteen imperative rules ([SKILL.md](skills/fable-mode/SKILL.md)), each written against a
 measured failure: triage (rigor is a dial), token economy, calibrated
 persistence, pre-ship verification, root-cause-not-first-cause,
 anti-overfit hypothesis discipline, a documented-intent procedure (grep the
@@ -54,8 +54,10 @@ rules in a `PERSONAL.md` you approve before anything is saved.
 **Claude Code:**
 
 ```sh
-git clone https://github.com/Fergana-Labs/fable-mode ~/.claude/skills/fable-mode
-# or copy SKILL.md into ~/.claude/skills/fable-mode/SKILL.md
+/plugin marketplace add Fergana-Labs/fergana-plugins   # then: /plugin install fable-mode@fergana-labs
+# or standalone:
+git clone https://github.com/Fergana-Labs/fable-mode && cp -r fable-mode/skills/fable-mode ~/.claude/skills/
+# or copy skills/fable-mode/SKILL.md into ~/.claude/skills/fable-mode/SKILL.md
 ```
 
 Then invoke with "fable mode" / "work like fable", or let it auto-trigger on
