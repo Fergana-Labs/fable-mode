@@ -1,1 +1,0 @@
-FIRST: read the fable-mode skill at the SKILL.md at this repo root and follow its protocol rigorously for this entire task — starting with rule 0 (triage) to size the task, then the rules the triage selects.

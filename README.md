@@ -11,7 +11,7 @@ unprompted. Those decisions are text. This skill is that text.
 
 ## Results
 
-Scores on the benchmark in [`bench/`](bench/) (pre-registered keys, byte-identical
+Scores from our controlled benchmark (pre-registered keys, byte-identical
 arenas, fresh agents, one variable per comparison):
 
 | baseline → **+ fable-mode** | Haiku 4.5 | Sonnet 5 | Opus 4.8 | Fable 5 |
@@ -28,8 +28,7 @@ arenas, fresh agents, one variable per comparison):
   specific rule targets (an overfit hypothesis, a premature give-up, a
   falsy-vs-missing bug) — the signature of transferred behavior, not noise.
 
-**Caveats, honestly:** single runs per cell (the deterministic arenas make
-replication cheap — run them before quoting magnitudes); one bug-hunt rule was
+**Caveats, honestly:** single runs per cell; one bug-hunt rule was
 derived from the bug family it later caught (the ARC lift is the clean
 evidence); and a skill transfers *judgement defaults*, not capability — no
 prompt closes a real perception or ceiling gap.
@@ -68,36 +67,6 @@ substantive tasks.
 ```sh
 stash skills install fable-mode-fable-level-judgement-for-any-claude-model-jt0cpq
 ```
-
-## Verify it yourself
-
-[`bench/`](bench/) regenerates the full benchmark deterministically — same
-seeds, same arenas, pre-registered keys — and grades any model ± any skill
-version:
-
-```sh
-cd bench
-python3 generate.py --arc --vision   # tasks + keys (ARC needs network; vision needs the venv in bench/README.md)
-python3 generate.py --arena my-model
-# run prompts/expN.md against arenas/expN/my-model with the model you're testing
-python3 grade.py                     # results.md
-```
-
-[`RUNME.md`](RUNME.md) is a self-running analysis of your *own* past sessions:
-hand the file to Claude Code and it produces a Fable-vs-Opus comparison report
-from your real work (blind-judged corrections, economy, autonomy, cost).
-
-Design rules that keep a comparison valid are in
-[`bench/README.md`](bench/README.md) — pre-registered keys, byte-identical
-arenas, grade the artifact not the claim.
-
-## Iterating the skill
-
-Edit `SKILL.md` → `python3 bench/generate.py --arena vNext` → run → grade →
-keep only rules that move a number. Two lessons from our own iterations:
-prefer deleting rules to adding them, and **write the rule as the grep, not
-the principle** — value-phrased rules only transfer to models that can already
-perceive the evidence; procedures transfer further down.
 
 ## Provenance
 
